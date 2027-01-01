@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>soundness report: messy sample</title>
+<style>
+body { font-family: system-ui, -apple-system, sans-serif; background: #faf7f2;
+  color: #1a1a1a; margin: 0; padding: 32px 24px; line-height: 1.5; }
+.wrap { max-width: 860px; margin: 0 auto; }
+h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.02em; }
+.sub { color: #555; margin: 0 0 24px; }
+.score { display: flex; align-items: baseline; gap: 16px; margin: 0 0 24px;
+  padding: 20px; background: #fff; border: 1px solid #e3ddd2; border-radius: 8px; }
+.big { font-size: 56px; font-weight: 700; line-height: 1; }
+.grade { font-size: 28px; font-weight: 700; color: #1a7f37; }
+.grade.low { color: #b3261e; }
+.meta { color: #555; }
+.cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 32px; }
+.card { background: #fff; border: 1px solid #e3ddd2; border-radius: 8px; padding: 12px; }
+.card .n { font-size: 24px; font-weight: 700; }
+.card .l { font-size: 13px; color: #555; }
+.card .n.bad { color: #b3261e; }
+.card .n.good { color: #1a7f37; }
+h2 { font-size: 20px; margin: 32px 0 12px; }
+.col { background: #fff; border: 1px solid #e3ddd2; border-radius: 8px;
+  padding: 16px; margin-bottom: 12px; }
+.col h3 { margin: 0 0 8px; font-size: 17px; }
+.bar { height: 8px; background: #eee7db; border-radius: 4px; overflow: hidden; margin: 8px 0; }
+.bar i { display: block; height: 100%; background: #1a7f37; }
+.bar i.mid { background: #b7791f; }
+.bar i.low { background: #b3261e; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+td, th { text-align: left; padding: 4px 8px 4px 0; vertical-align: top; }
+th { color: #555; font-weight: 600; }
+.issues { margin: 8px 0 0; padding-left: 18px; }
+.issues li { margin-bottom: 4px; }
+.issues li::marker { color: #b3261e; }
+.ok { color: #1a7f37; }
+.foot { color: #888; font-size: 13px; margin-top: 32px; }
+</style>
+</head>
+<body>
+<div class='wrap'>
+<h1>soundness report</h1>
+<p class='sub'>messy sample &middot; 40 rows &middot; 6 columns</p>
+<div class='score'>
+<span class='big'>91.6</span>
+<span class='grade '>grade a</span>
+<span class='meta'>overall quality score, 0 to 100</span>
+</div>
+<div class='cards'><div class='card'><div class='n '>40</div><div class='l'>rows</div></div><div class='card'><div class='n '>6</div><div class='l'>columns</div></div><div class='card'><div class='n bad'>9</div><div class='l'>missing values</div></div><div class='card'><div class='n bad'>5</div><div class='l'>duplicate rows</div></div><div class='card'><div class='n bad'>12</div><div class='l'>other issues</div></div></div>
+<h2>columns</h2>
+
+<section class='col'>
+<h3>date <span class='meta'>(datetime, score 95.0)</span></h3>
+<div class='bar'><i class='' style='width:95.0%'></i></div>
+<table>
+<tr><th>values</th><td>38 present, 12 unique</td></tr>
+<tr><th>most common</th><td><table><tr><td>2026-01-01</td><td>5</td></tr><tr><td>2026-01-06</td><td>5</td></tr><tr><td>2026-01-02</td><td>4</td></tr><tr><td>2026-01-05</td><td>4</td></tr><tr><td>2026-01-03</td><td>3</td></tr></table></td></tr>
+</table>
+<ul class='issues'><li>2 missing values (5.0%)</li><li>type problems: not a date</li></ul>
+</section>
+
+<section class='col'>
+<h3>store <span class='meta'>(text, score 100.0)</span></h3>
+<div class='bar'><i class='' style='width:100.0%'></i></div>
+<table>
+<tr><th>values</th><td>40 present, 3 unique</td></tr>
+<tr><th>most common</th><td><table><tr><td>ikeja</td><td>14</td></tr><tr><td>lekki</td><td>13</td></tr><tr><td>ibadan</td><td>13</td></tr></table></td></tr>
+</table>
+<p class='ok'>no issues found</p>
+</section>
+
+<section class='col'>
+<h3>product <span class='meta'>(text, score 100.0)</span></h3>
+<div class='bar'><i class='' style='width:100.0%'></i></div>
+<table>
+<tr><th>values</th><td>40 present, 3 unique</td></tr>
+<tr><th>most common</th><td><table><tr><td>zobo</td><td>14</td></tr><tr><td>fried rice</td><td>13</td></tr><tr><td>soap</td><td>13</td></tr></table></td></tr>
+</table>
+<p class='ok'>no issues found</p>
+</section>
+
+<section class='col'>
+<h3>category <span class='meta'>(text, score 80.0)</span></h3>
+<div class='bar'><i class='' style='width:80.0%'></i></div>
+<table>
+<tr><th>values</th><td>40 present, 8 unique</td></tr>
+<tr><th>most common</th><td><table><tr><td>drinks</td><td>12</td></tr><tr><td>household</td><td>12</td></tr><tr><td>food</td><td>11</td></tr><tr><td>Household</td><td>1</td></tr><tr><td>FOOD</td><td>1</td></tr></table></td></tr>
+</table>
+<ul class='issues'><li>inconsistent spelling of drinks: Drinks, drinks, drinks </li><li>inconsistent spelling of food: FOOD, Food, food</li><li>inconsistent spelling of household: Household, household</li></ul>
+</section>
+
+<section class='col'>
+<h3>quantity <span class='meta'>(numeric, score 91.0)</span></h3>
+<div class='bar'><i class='' style='width:91.0%'></i></div>
+<table>
+<tr><th>values</th><td>37 present, 18 unique</td></tr>
+<tr><th>most common</th><td><table><tr><td>18</td><td>8</td></tr><tr><td>19</td><td>4</td></tr><tr><td>11</td><td>3</td></tr><tr><td>12</td><td>3</td></tr><tr><td>8</td><td>3</td></tr></table></td></tr>
+</table>
+<ul class='issues'><li>3 missing values (7.5%)</li><li>type problems: five, 12a, twelve</li><li>outliers: 400.0</li></ul>
+</section>
+
+<section class='col'>
+<h3>unit_price <span class='meta'>(numeric, score 91.0)</span></h3>
+<div class='bar'><i class='' style='width:91.0%'></i></div>
+<table>
+<tr><th>values</th><td>36 present, 32 unique</td></tr>
+<tr><th>most common</th><td><table><tr><td>504</td><td>2</td></tr><tr><td>2069</td><td>2</td></tr><tr><td>397</td><td>2</td></tr><tr><td>1031</td><td>2</td></tr><tr><td>2533</td><td>1</td></tr></table></td></tr>
+</table>
+<ul class='issues'><li>4 missing values (10.0%)</li><li>type problems: 1,200, ₦850, free</li><li>outliers: 25000.0</li></ul>
+</section>
+
+<p class='foot'>generated by soundness, a data quality profiling toolkit</p>
+</div>
+</body>
+</html>
