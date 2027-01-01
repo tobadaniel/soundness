@@ -1,0 +1,41 @@
+date,store,product,category,quantity,unit_price
+2026-01-01,ikeja,zobo,drinks,11,504
+2026-01-02,lekki,fried rice,food,13,2533
+2026-01-03,ibadan,soap,household,2,548
+2026-01-04,ikeja,zobo,drinks,18,446
+2026-01-05,lekki,fried rice,food,12,2393
+2026-01-06,ibadan,soap,household,2,1439
+2026-01-07,ikeja,zobo,drinks,7,388
+2026-01-08,lekki,fried rice,food,3,2088
+2026-01-09,ibadan,soap,household,14,543
+2026-01-10,ikeja,zobo,drinks,8,442
+2026-01-01,lekki,fried rice,food,18,2069
+2026-01-02,ibadan,soap,household,2,653
+2026-01-03,ikeja,zobo,drinks,8,413
+2026-01-04,lekki,fried rice,food,19,2399
+2026-01-05,ibadan,soap,household,13,501
+2026-01-06,ikeja,zobo,drinks,8,397
+2026-01-07,lekki,fried rice,food,18,2958
+2026-01-08,ibadan,soap,household,5,993
+2026-01-09,ikeja,zobo,drinks,14,497
+2026-01-10,lekki,fried rice,food,18,1441
+2026-01-01,ibadan,soap,household,19,1031
+2026-01-02,ikeja,zobo,drinks,18,535
+2026-01-03,lekki,fried rice,food,4,2391
+2026-01-04,ibadan,soap,household,19,784
+2026-01-05,ikeja,zobo,drinks,12,449
+2026-01-06,lekki,fried rice,food,18,2658
+2026-01-07,ibadan,soap,household,3,522
+2026-01-08,ikeja,zobo,drinks,20,560
+2026-01-09,lekki,fried rice,food,16,2593
+2026-01-10,ibadan,soap,household,18,1275
+2026-01-01,ikeja,zobo,drinks,11,826
+2026-01-02,lekki,fried rice,food,19,2128
+2026-01-03,ibadan,soap,household,12,1013
+2026-01-04,ikeja,zobo,drinks,8,534
+2026-01-05,lekki,fried rice,food,23,2797
+2026-01-06,ibadan,soap,household,8,567
+2026-01-07,ikeja,zobo,drinks,19,657
+2026-01-08,lekki,fried rice,food,17,2213
+2026-01-09,ibadan,soap,household,11,1319
+2026-01-10,ikeja,zobo,drinks,10,424
