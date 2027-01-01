@@ -1,0 +1,25 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: install dependencies
+        run: pip install -r requirements.txt
+      - name: install soundness
+        run: pip install -e .
+      - name: run tests
+        run: python -m pytest -q
+      - name: smoke test the cli on both samples
+        run: |
+          python -m soundness data/clean.csv -o /tmp/clean-report.html
+          python -m soundness data/messy.csv -o /tmp/messy-report.html
+          python -m soundness data/messy.xlsx -o /tmp/xlsx-report.html
